@@ -31,7 +31,19 @@ Koneen paikallisessa lähiverkossa käymä liikennne perustuu fyysisiin osoittei
 Esim. halutaan muodostaa yhteys palvelimeen `sql1.starasofr.intra`:
 1. Katsotaan omista IP-asetuksista DNS-palvelimen IP-osoite ja kysytään siltä palvelimen IP-osoitetta
 2. DNS-palvelin vastaa, että tietokantapalvelin löytyy IP-osoitteesta `192.168.253.63`
-3. Saatua osoitetta verrataan oman osoitteeseen `192.168.253.63/24`. Siinä 24 ensimmäistä bittiä kuuluu osoitteen verkko-osaan, jolloin verkoksi tulee `192.168.253.0`eli kolme ensimmäistä pisteiden erottamaa ''oktettia'' muodostavat verkko-osan, viimeisen oktetin jäädesä koneen osoitteeksi ko. verkon sisällä. Jos oma maski (24) yhdistetään palvelimen osoiteeseen, silla on sama verkko -osa. Tästä päätellään, ettää molemmat koneet sijaitsevat samassa lähiverkossa(Local Area Network, LAN).
+3. Saatua osoitetta verrataan oman osoitteeseen `192.168.253.63/24`. Siinä 24 ensimmäistä bittiä kuuluu osoitteen verkko-osaan, jolloin verkoksi tulee `192.168.253.10`eli kolme ensimmäistä pisteiden erottamaa ''oktettia'' muodostavat verkko-osan, viimeisen oktetin jäädesä koneen osoitteeksi ko. verkon sisällä. Jos oma maski (24) yhdistetään palvelimen osoiteeseen, silla on sama verkko -osa. Tästä päätellään, ettää molemmat koneet sijaitsevat samassa lähiverkossa(Local Area Network, LAN).
 4. Koska koneet ovat samassa verkossa pitää selvitää MAC-osoitr.Se saadaan selville**Address Resolution Protocol** :n avulla lähettämällä ns. ARP-kysely kaikille lähiverkon koneille "192.168.196.10"kerro MAC-osoitteessi. Kone jolla  on osoite, vastaa ja kertoo oman MAC-osoitteensa tyylin "192.168.196.10" on "A0-00-5D-36-FF-D2".
 5.Työasema tallentaa tämän tiedon ARP-välimuistiinsa (Windows-koneessa 4 min. ajaksi).
 6. Työasema lähettää viestin tähän osoitteeseen, jonka lähiverkon kytkin välittää oikeaan kaapeliin.
+
+###Oktetti
+
+Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit pattern).  Kyseessä on binaarimuotoinen esitys, mutta koska luvuista tulee pitkiä, käytetään lyhyempiä muotoja eli kymmenjärjestelmän (desimaali) tai 16-järjestelmän lukuja(heksamaali)
+|Binääri|Heksadesimaali|Desimaali|
+|---|---|
+|1111 1111 |FF| 255
+|0000 0000|00|0
+
+Binääriluvut ovat 2:n potensseja,, esim. `1011 0011` luetaa oikealta vasemalle 1x2<sup>0</sup> + 1x2<sup>1</sup>+0x2<sup>3</sup>+0x2<sup>4</sup>+1x2<sup>5</sup>+1x2<sup>6</sup>+0x2<sup>7</sup>+1x2<sup>8</sup>=179
+ 1 +2 + 16 + 32+ 128=179.
+
