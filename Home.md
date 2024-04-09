@@ -4,7 +4,7 @@
 
 Kuvassa on kuvattu koulun verkon ydinpalvelut yhden luokassa olevan koneen kannalta. Kone Windows 11 - käyttöjärjestelämää käyttävä työasema. Kaaviossa on koneen TCP/IP asetusten ikkuna ja sitten liittyvät palvelimet, joiden IP-osoiteet on saatu DHCP- palvelimelta.
 ## DHCP- palvelu
-Nykyaikaisissa koto- ja ydinverkoissa työasemat saavat tarvitsemansa asetukset ** Dynamic Host Configuration Protocol** -protokollaa (DHSP)käyttävältä palvelimelta. Se antaa työasemalle minimissään seuraavat asetukset:
+Nykyaikaisissa koti- ja ydinverkoissa työasemat saavat tarvitsemansa asetukset ** Dynamic Host Configuration Protocol** -protokollaa (DHSP)käyttävältä palvelimelta. Se antaa työasemalle minimissään seuraavat asetukset:
 
 * IP-osoite
 * IP-osoitteen verkko- ja koneosaan jakava verkkopeite()maski
