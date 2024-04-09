@@ -7,7 +7,7 @@ Kuvassa on kuvattu koulun verkon ydinpalvelut yhden luokassa olevan koneen kanna
 Nykyaikaisissa koti- ja ydinverkoissa työasemat saavat tarvitsemansa asetukset ** Dynamic Host Configuration Protocol** -protokollaa (DHSP)käyttävältä palvelimelta. Se antaa työasemalle minimissään seuraavat asetukset:
 
 * IP-osoite
-* IP-osoitteen verkko- ja koneosaan jakava verkkopeite()maski
+* IP-osoitteen verkko- ja koneosaan jakava verkkopeite(maski)
 * Lähimmän reitittimen IP osoite eli ns oletusyhdyskäytävä (Default Gateway)
 * Internet -nimipalvelinten (omain Name Service, DNS) IP- osoitteet
 
