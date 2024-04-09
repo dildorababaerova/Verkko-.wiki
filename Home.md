@@ -36,9 +36,11 @@ Esim. halutaan muodostaa yhteys palvelimeen `sql1.starasofr.intra`:
 5.Työasema tallentaa tämän tiedon ARP-välimuistiinsa (Windows-koneessa 4 min. ajaksi).
 6. Työasema lähettää viestin tähän osoitteeseen, jonka lähiverkon kytkin välittää oikeaan kaapeliin.
 
-###Oktetti
+### Oktetti
 
 Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit pattern).  Kyseessä on binaarimuotoinen esitys, mutta koska luvuista tulee pitkiä, käytetään lyhyempiä muotoja eli kymmenjärjestelmän (desimaali) tai 16-järjestelmän lukuja(heksamaali)
+
+
 |Binääri|Heksadesimaali|Desimaali|
 |---|---|
 |1111 1111 |FF| 255
