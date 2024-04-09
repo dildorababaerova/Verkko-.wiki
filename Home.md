@@ -42,7 +42,7 @@ Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit pattern).  Kyseessä on 
 
 
 |Binääri|Heksadesimaali|Desimaali
-|---|---|
+|---|---|---|
 |1111 1111 |FF| 255
 |0000 0000|00|0
 
